@@ -16,4 +16,4 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 
 * **pdf/PRAC1_VC_OB.pdf**: Memoria PDF de la práctica
 
-* csv/prestamos_enisa.csv: Dataset resultante en formato CSV
+* **csv/prestamos_enisa.csv**: Dataset resultante en formato CSV
