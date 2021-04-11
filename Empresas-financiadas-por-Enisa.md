@@ -14,6 +14,6 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 
 * **src/requirements.txt**: Fichero de requerimientos de librerías
 
-* **pdf/PRAC1_VC_OB.pdf**: Memoria PDF de la práctica
+* **pdf/Memoria de la práctica.pdf**: Memoria PDF de la práctica
 
 * **csv/prestamos_enisa.csv**: Dataset resultante en formato CSV
